@@ -1,0 +1,6 @@
+
+body { font-family: Arial; text-align: center; background: #f0f2f5; }
+h1 { background: #202b45; color: white; padding: 25px; }
+p { font-size: 22px; }
+button { background: #3867d6; color: white; padding: 12px 20px; border: none; border-radius: 7px; cursor: pointer; margin: 5px; }
+button:hover { background: #254a9b; }
